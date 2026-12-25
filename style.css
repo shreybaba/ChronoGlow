@@ -1,0 +1,38 @@
+@font-face {
+  font-family: "DSEG";
+  src: url("assets/font/DSEG7Classic-Bold.woff2");
+}
+
+body {
+  background: #0b0b0b;
+  color: #eaf6ff;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+a {
+  color: #1e90ff;
+  margin: 0 10px;
+}
+
+#digital-clock {
+  font-family: "DSEG", monospace;
+  font-size: clamp(2.5rem, 11vw, 7rem);
+  width: fit-content;
+  margin: 150px auto 0;
+  position: relative;
+  text-shadow:
+    0 0 5px #1e90ff,
+    0 0 15px #1e90ff,
+    0 0 40px #1e90ff;
+}
+
+#digital-clock::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: -25%;
+  width: 150%;
+  height: 150px;
+  background: radial-gradient(ellipse at top, #1e90ff55, transparent 70%);
+}
