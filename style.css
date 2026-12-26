@@ -36,3 +36,52 @@ a {
   height: 150px;
   background: radial-gradient(ellipse at top, #1e90ff55, transparent 70%);
 }
+#analog-clock {
+  width: 250px;
+  height: 250px;
+  margin: 200px auto;
+  border: 3px solid #eaf6ff;
+  border-radius: 50%;
+  box-shadow:
+    0 0 20px #1e90ff,
+    inset 0 0 20px #1e90ff;
+  position: relative;
+}
+
+#analog-clock::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    from -1deg,
+    #eaf6ff 0 2deg,
+    transparent 2deg 30deg
+  );
+  mask: radial-gradient(closest-side, transparent 85%, black 86%);
+}
+
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom;
+  background: #eaf6ff;
+  box-shadow: 0 0 10px #1e90ff;
+}
+
+#hour-hand {
+  width: 6px;
+  margin-left: -3px;
+  height: 60px;
+}
+#minute-hand {
+  width: 4px;
+  margin-left: -2px;
+  height: 90px;
+}
+#second-hand {
+  width: 2px;
+  margin-left: -1px;
+  height: 105px;
+}
