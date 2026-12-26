@@ -85,3 +85,13 @@ a {
   margin-left: -1px;
   height: 105px;
 }
+/* hide analog and Pomodoro unless clicked */
+#analog-clock:not(:target),
+#pomodoro:not(:target) {
+  display: none;
+}
+
+/* hide digital when another view is open */
+body:has(#analog-clock:target, #pomodoro:target) #digital-clock {
+  display: none;
+}
