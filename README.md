@@ -12,17 +12,21 @@ A neon-themed clock app with analog and digital views and a Pomodoro timer, buil
 - Fullscreen mode
 - Tabs to switch between views
 - Neon blue dark design
+- Installable PWA that works offline
+
+## Install it
+
+Open the live demo in Chrome or Edge and choose the install option in the address bar or menu. On iPhone, use Share, then Add to Home Screen.
 
 ## Run it locally
 
 1. Download or clone this repository.
-2. Open `index.html` in your browser, or use Live Server in VS Code.
+2. Open it with Live Server in VS Code.
 
 ## Coming next
 
 - Alarm sound and break sessions
 - Light mode
-- Installable PWA with offline support
 - Stopwatch, timer and alarm
 
 ## Credits

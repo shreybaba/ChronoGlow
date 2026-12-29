@@ -62,3 +62,6 @@ document.getElementById("fullscreen").addEventListener("click", function () {
     document.documentElement.requestFullscreen();
   }
 });
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}
