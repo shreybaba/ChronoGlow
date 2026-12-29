@@ -17,3 +17,40 @@ function updateClock() {
 
 updateClock();
 setInterval(updateClock, 1000);
+const timer = document.getElementById("timer");
+let timeLeft = 25 * 60; // in seconds
+let endTime;
+let intervalId = null;
+
+function showTimer() {
+  const m = String(Math.floor(timeLeft / 60)).padStart(2, "0");
+  const s = String(timeLeft % 60).padStart(2, "0");
+  timer.textContent = m + ":" + s;
+}
+
+function tick() {
+  timeLeft = Math.max(0, Math.round((endTime - Date.now()) / 1000));
+  showTimer();
+  if (timeLeft === 0) pauseTimer();
+}
+
+function startTimer() {
+  if (intervalId !== null || timeLeft === 0) return; // already running or finished
+  endTime = Date.now() + timeLeft * 1000;
+  intervalId = setInterval(tick, 250);
+}
+
+function pauseTimer() {
+  clearInterval(intervalId);
+  intervalId = null;
+}
+
+function resetTimer() {
+  pauseTimer();
+  timeLeft = 25 * 60;
+  showTimer();
+}
+
+document.getElementById("start").addEventListener("click", startTimer);
+document.getElementById("pause").addEventListener("click", pauseTimer);
+document.getElementById("reset").addEventListener("click", resetTimer);
