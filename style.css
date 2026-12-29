@@ -95,3 +95,21 @@ a {
 body:has(#analog-clock:target, #pomodoro:target) #digital-clock {
   display: none;
 }
+#timer {
+  font-family: "DSEG", monospace;
+  font-size: 5rem;
+  margin: 100px 0 40px;
+  text-shadow:
+    0 0 5px #1e90ff,
+    0 0 30px #1e90ff;
+}
+
+#pomodoro button {
+  background: transparent;
+  color: #eaf6ff;
+  border: 1px solid #1e90ff;
+  border-radius: 20px;
+  padding: 10px 24px;
+  margin: 0 6px;
+  cursor: pointer;
+}
