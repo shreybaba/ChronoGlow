@@ -129,3 +129,11 @@ body:has(#analog-clock:target, #pomodoro:target) #digital-clock {
   margin: 0 6px;
   cursor: pointer;
 }
+#fullscreen {
+  background: transparent;
+  color: #eaf6ff;
+  border: 1px solid #1e90ff;
+  border-radius: 20px;
+  padding: 6px 16px;
+  cursor: pointer;
+}

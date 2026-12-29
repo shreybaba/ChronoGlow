@@ -54,3 +54,11 @@ function resetTimer() {
 document.getElementById("start").addEventListener("click", startTimer);
 document.getElementById("pause").addEventListener("click", pauseTimer);
 document.getElementById("reset").addEventListener("click", resetTimer);
+
+document.getElementById("fullscreen").addEventListener("click", function () {
+  if (document.fullscreenElement) {
+    document.exitFullscreen();
+  } else {
+    document.documentElement.requestFullscreen();
+  }
+});
