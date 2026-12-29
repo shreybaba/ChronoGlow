@@ -2,11 +2,15 @@
 
 A neon-themed clock app with analog and digital views and a Pomodoro timer, built with HTML, CSS and JavaScript.
 
+**Live demo:** https://YOUR-USERNAME.github.io/chronoglow/
+
 ## Features
 
 - Digital clock with seconds
 - Analog clock with hour, minute and second hands
 - 25-minute Pomodoro timer with start, pause and reset
+- Fullscreen mode
+- Tabs to switch between views
 - Neon blue dark design
 
 ## Run it locally
