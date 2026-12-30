@@ -9,10 +9,31 @@ A neon-themed clock app with analog and digital views and a Pomodoro timer, buil
 - Digital clock with seconds
 - Analog clock with hour, minute and second hands
 - 25-minute Pomodoro timer with start, pause and reset
-- Fullscreen mode
 - Tabs to switch between views
 - Neon blue dark design
 - Installable PWA that works offline
+
+## Structure
+
+```text
+ChronoGlow/
+│
+├── assets/
+│   ├── font/
+│   │   ├── DSEG-LICENSE.txt
+│   │   └── DSEG7Classic-Bold.woff2
+│   │
+│   └── icons/
+│       ├── icon-192.png
+│       └── icon-512.png
+│
+├── index.html
+├── manifest.json
+├── README.md
+├── script.js
+├── style.css
+└── sw.js
+```
 
 ## Install it
 
