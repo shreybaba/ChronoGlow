@@ -2,7 +2,7 @@
 
 A neon-themed clock app with analog and digital views and a Pomodoro timer, built with HTML, CSS and JavaScript.
 
-**Live demo:** https://YOUR-USERNAME.github.io/chronoglow/
+**Live demo:** https://shreybaba.github.io/ChronoGlow/
 
 ## Features
 
